@@ -5007,8 +5007,8 @@ function renderBirthdays() {
           <button onclick="copyBdayMessage(this, \`${message.replace(/`/g,"'")}\`)"
             style="background:#25D366;color:#fff;border:none;border-radius:8px;padding:8px 16px;
             font-size:12px;font-weight:700;cursor:pointer;">📱 Copy WhatsApp Message</button>
-          ${c.phone?`<a href="https://wa.me/234${c.phone.replace(/^0/,'').replace(/\D/,'')}?text=${encodeURIComponent(message)}"
-            target="_blank" style="background:#128C7E;color:#fff;border-radius:8px;padding:8px 16px;
+          ${c.phone?`<a href="https://wa.me/234${c.phone.replace(/^0/,'').replace(/\D/g,'')}?text=${encodeURIComponent(message)}"
+            target="_blank" rel="noopener" style="background:#128C7E;color:#fff;border-radius:8px;padding:8px 16px;
             font-size:12px;font-weight:700;text-decoration:none;">Open in WhatsApp ↗</a>`:""}
         </div>
       </div>`;
