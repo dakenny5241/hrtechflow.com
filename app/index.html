@@ -35,8 +35,6 @@
 <!-- Prevent phone number detection -->
 <meta name="format-detection" content="telephone=no"/>
 
-<!-- Safe area for notch phones (iPhone X+) -->
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
 <style>
 /* ── Reset & Base ─────────────────────────────────────────── */
@@ -10279,7 +10277,7 @@ function payNow() {
     pro:     "https://paystack.com/pay/hrflow-pro",
   };
   const url = links[selectedTrialPlan] || links.starter;
-  window.open(url, "_blank");
+  window.open(url, "_blank", "noopener");
   // Show instruction to user
   showToast("Complete payment on Paystack — your account will be activated within 24 hours.");
 }
